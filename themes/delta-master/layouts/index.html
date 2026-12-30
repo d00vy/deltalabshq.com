@@ -148,14 +148,11 @@
             <a href="{{ .Permalink }}" class="h4">{{ .Title }}</a>
             <p>{{ .Params.Description }}</p>
             <div class="mb-4">
+              <small class="d-block">Historical price</small>
               <span class="lead text-primary">${{ .Params.Price }}</span>
               <s>${{ .Params.PriceBefore }}</s>
             </div>
-            <button class="snipcart-add-item btn btn-sm btn-outline-primary" data-item-id="{{ .Params.ProductID }}"
-              data-item-name="{{ .Title }}" {{ range first 1 .Params.Images }} data-item-image="{{ .image | absURL }}"
-              {{ end }} data-item-price="{{ .Params.Price }}" data-item-url="{{ .Permalink }}">
-              Add to cart
-            </button>
+            <a href="{{ .Permalink }}" class="btn btn-primary">View details</a>
           </div>
         </div>
       </div>
@@ -189,36 +186,11 @@
             <a href="{{ .Permalink }}" class="h4 card-title">{{ .Title }}</a>
             <p>{{ .Params.Description | markdownify }}</p>
             <div class="mb-4">
+              <small class="d-block">Historical price</small>
               <span class="lead text-primary">${{ .Params.Price }}</span>
               <s>{{ with .Params.PriceBefore }} ${{ . }}{{ end }}</s>
             </div>
-            <button class="snipcart-add-item btn btn-primary" 
-            data-item-id="{{ .Params.ProductID }}"
-            data-item-name="{{ .Title }}" 
-            {{ range first 1 .Params.Images }} 
-            data-item-image="{{ .image | absURL }}"
-            {{ end }} 
-            data-item-price="{{ .Params.Price }}" 
-            data-item-url="{{ .Permalink }}" 
-  
-            {{ with .Params.flavors }}
-            data-item-custom1-name="Choose Flavor"
-            data-item-custom1-required="true"
-            data-item-custom1-options="{{ delimit . "|" }}"
-            {{ end }}
-            {{ with .Params.dosage }}
-            data-item-custom2-name="Choose Dosage"
-            data-item-custom2-required="true"
-            data-item-custom2-options="{{ delimit . "|" }}"
-            {{ end }}
-            {{ with .Params.size }}
-            data-item-custom3-name="Choose Size"
-            data-item-custom3-required="true"
-            data-item-custom3-options="{{ delimit . "|" }}"
-            {{ end }}
-            >
-            Add to cart
-          </button>
+            <a href="{{ .Permalink }}" class="btn btn-primary">View details</a>
           </div>
         </div>
       </div>

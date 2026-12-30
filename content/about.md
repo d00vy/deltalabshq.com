@@ -6,6 +6,4 @@ description : "this is a meta description"
 author: Jane A. Doe
 ---
 
-#### Delta Labs is committed to you - our customer.
-
-Our handcrafted products are made in small batches using clean, simple, and effective ingredients so that we can offer the highest quality products. This allows us to offer the most value to our customers with competitive and accessible pricing.
+This is an archived web-design project for the former Delta Labs LLC storefront. The business is permanently closed, and product and article content is retained solely as historical examples of the site design.

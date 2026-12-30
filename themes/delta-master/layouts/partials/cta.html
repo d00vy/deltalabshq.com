@@ -11,9 +11,11 @@
         <a href="{{ .link | absURL }}" class="btn btn-dark">{{ .label }}</a>
         {{ end }}
       </div>
+      {{ with .image }}
       <div class="col-lg-4 col-md-5 position-relative">
-        <img class="cta-image" src="{{ .image | absURL }}" alt="">
+        <img class="cta-image" src="{{ . | absURL }}" alt="">
       </div>
+      {{ end }}
     </div>
   </div>
 </section>

@@ -19,18 +19,18 @@ banner:
 about:
   enable: true
   title: "Original. Authentic. Committed."
-  content: "Delta Labs is committed to you - our customer.<br>Our handcrafted products are made in small batches using clean, simple, and effective ingredients so that we can offer the highest quality products."
+  content: "A former storefront created for Delta Labs LLC, preserved as a static web-design portfolio demo."
   image: "images/circle-profile-logo.png"
 
 ###################### Call to action ########################
 cta:
   enable: true
-  title: "Get a Free Hand Sanitizer!"
-  content: "With any purchase over $25. Available for limited time only. <br> Grab one while you still can!"
+  title: "From the archive"
+  content: "Browse this historical storefront. The business is now permanently closed and the products are not available for sale."
   #image: "images/cta-hand-sanitizer.png"
   overlayImage: "images/overlay-for-web.png"
   button:
-    label: "Shop Now"
+    label: "View catalog"
     link: "products"
 
 ######################## Products #############################
@@ -42,7 +42,7 @@ products:
 ########################## Product Slider ########################
 productSlider:
   enable: true
-  title: "Shop Our Products"
+  title: "Archived Product Catalog"
   link: "products"
   # product item comes from "content/products"
 

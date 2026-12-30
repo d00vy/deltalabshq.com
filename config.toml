@@ -1,7 +1,7 @@
 ######################## default configuration ####################
-baseURL = "https://deltalabshq.com"
+baseURL = "https://deltalabshq.netlify.app/"
 languageCode = "en-us"
-title = "Delta Labs HQ | Original. Authentic. Committed."
+title = "Delta Labs HQ | Archived portfolio demo"
 theme = "delta-master"
 summaryLength = "25"
 paginate = 10
@@ -26,8 +26,6 @@ disqusShortname = ""
   link = "plugins/main.css"
 #  [[params.plugins.css]]
 #  link = "https://cdn.snipcart.com/themes/v3.0.19/default/snipcart.css"
-  [[params.plugins.css]]
-  link = "https://cdn.snipcart.com/themes/2.0/base/snipcart.min.css"
 
   # JS Plugins
   [[params.plugins.js]]
@@ -47,7 +45,7 @@ disqusShortname = ""
 #  weight = 5
 
   [[menu.main]]
-  name = "Shop"
+  name = "Catalog"
   URL = "products"
   weight = 1
   
@@ -87,15 +85,7 @@ disqusShortname = ""
   URL = "faq"
   weight = 4
 
-  [[menu.footer]]
-  name = "Terms & Conditions"
-  URL = "terms-conditions"
-  weight = 5
 
-  [[menu.footer]]
-  name = "Privacy Policy"
-  URL = "privacy-policy"
-  weight = 6
 
 #  [[menu.footer]]
 #  name = "Contact"
@@ -109,31 +99,27 @@ bannerLogo ="images/logo-banner.png"
 home = "Home"
 
 # Meta data
-description = "Delta Labs HQ"
+description = "Archived portfolio demonstration of the former Delta Labs storefront."
 author = "Delta Labs LLC"
 
 # Contact Information
-mobile = "501-747-1618"
-email = "support@deltalabshq.com"
 # location = "Little Rock, AR"
 
 # disclaimer
-disclaimer = "We believe in our products, and we believe in your ability to discover what works best for you.<br>However, the statements regarding these products have not been evaluated by the Food and Drug Administration.<br>These products are not intended to diagnose, treat, cure or prevent any disease.<br/>Delta Labs LLC does not sell or distribute any products that are in violation of the United States Controlled Substances Act.<br/>By using this site, you're agreeing to follow the [Terms & Conditions](terms-conditions) and [Privacy Policy](privacy-policy)."
+disclaimer = "This business is permanently closed. Product descriptions, prices, FAQs and articles are historical examples retained for portfolio purposes; they are not current product, medical or legal guidance. No purchases or support are available."
 
 # copyright
-copyright = "| Copyright &copy; 2020 [Delta Labs LLC](https://deltalabshq.com) All Rights Reserved |<br>"
+copyright = "| Copyright &copy; 2020 Delta Labs LLC All Rights Reserved |<br>"
 
   # Preloader
   [params.preloader]
-  enable = true
+  enable = false
   preloader = "/images/animated-triangle.gif" # use .png , .svg or .gif format
 
   # Product Rating
   # it works with https://rating-widget.com/ , you will get the ID and publicKey after creating your account there.
   [params.rating]
-  enable = true
-  websiteID = "444334"
-  publicKey = "811cf0927332bf51f2e12f84608594ac"
+  enable = false
 
   # Social Site
 #  [[params.social]]
@@ -164,22 +150,18 @@ copyright = "| Copyright &copy; 2020 [Delta Labs LLC](https://deltalabshq.com) A
   [params.snipcart]
   testing = false
   live = false
-  preversion = true
-  jsLink = "https://cdn.snipcart.com/themes/v3.0.19/default/snipcart.js"
-  testingAPI = "MGZhMDRhMWMtYjhkNi00MDNmLThhMTktMzRkNGJkOGRlN2RmNjM3MzI4NTE0MDcxMjQ3Mzg3"
-  liveAPI = "MzE4YTU0MTUtOGZjYS00YzMwLWE4MmUtMjUzMzU1MGU2MTkwNjM3MzI4NTE0MDcxMjQ3Mzg3"
+  preversion = false
 
 
   [params.tawk]
   enable = false
 
   [params.liveChat]
-  enable = true
+  enable = false
 
   # google map
   [params.googleMap]
   enable = false
-  gmapAPI = "https://maps.googleapis.com/maps/api/js?key=AIzaSyCcABaamniA6OL5YvYSpB3pFMNrXwXnLwU&libraries=places"
   mapLatitude = "51.5223477"
   mapLongitude = "-0.1622023"
   mapMarker = "images/marker.png"
