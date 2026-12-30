@@ -1,5 +1,5 @@
 <h1 align="center">
-  <a href="https://deltalabshq.com">
+  <a href="https://deltalabshq.netlify.app/">
     deltalabshq.com
   </a>
 </h1>
@@ -31,7 +31,7 @@
   </a>
 </p>
 
-> Unfortunately, Delta Labs LLC has permanently closed it's doors and is no longer in operation.
+> Delta Labs LLC permanently closed. The site is preserved as a noncommercial portfolio demonstration only, with checkout, contact links, chat, and customer ratings disabled.
 
 This is a custom built, static-file e-commerce store with a blogging area for **Delta Labs LLC**, a cannabinoid retailer in Little Rock, AR.
 
